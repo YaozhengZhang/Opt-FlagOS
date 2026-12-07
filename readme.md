@@ -2,21 +2,19 @@
 
 # 实验环境
 
-本次实验使用的是组委会提供的镜像，官方复现时，请确保在组委会提供的镜像下，以下是目录说明：
+- 模型：MiniCPM5\-2B
 
-- 模型：/workspace/MiniCPM5\-2B
+- evalscope 评测数据集：math\_500
 
-- evalscope 评测数据集：/workspace/evalscope\-datasets/math\_500
-
-- vllm\-plugin\-FL：/workspace/vllm\-plugin\-FL
-
-- FlagGems：/workspace/FlagGems
+- FlagGems
 
 硬件：天数V150（显存32GB） 沐曦C500（显存64GB）均是单卡实验。
 
 # 编译流程
 
-1. 首先将vllm\-plugin\-FL上传至 /workspace目录下
+本例使用workspce目录，复现时注意更新目录
+
+1. 首先将vllm\-plugin\-FL上传至 workspace目录下
 
 2. 然后，执行以下命令进行源码编译
 
